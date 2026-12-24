@@ -11,14 +11,14 @@
     "render:poster": "remotion still src/index.ts CommonsPoster out/commons-poster.png"
   },
   "dependencies": {
-    "@remotion/media": "4.0.499",
+    "@remotion/media": "4.0.551",
     "lucide-react": "1.26.0",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "remotion": "4.0.499"
   },
   "devDependencies": {
-    "@remotion/cli": "4.0.499",
+    "@remotion/cli": "4.0.551",
     "@types/node": "^20.19.0",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
